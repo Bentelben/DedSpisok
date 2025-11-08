@@ -6,7 +6,7 @@ COMPILER_FLAGS := $(DED_FLAGS) $(MY_FLAGS)
 
 BUILD_DIR := build
 
-sources := main spisok
+sources := main spisok logger
 
 .PHONY: build clean
 

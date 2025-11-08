@@ -5,45 +5,165 @@ splines=ortho;
 {
 rank=same;
 fix0 [style=invis];
-node0 [shape=record, label="<name> Node 0 | value = 0 | {<next> next = 1 | <prev> prev = 3} "];
+node0 [shape=record, label="<name> Node 0 | value = 0 | {<next> next = 1 | <prev> prev = 17} "];
 }
 {
 rank=same;
 fix1 [style=invis];
-node1 [shape=record, label="<name> Node 1 | value = 42 | {<next> next = 3 | <prev> prev = 0} "];
+node1 [shape=record, label="<name> Node 1 | value = 42 | {<next> next = 2 | <prev> prev = 0} "];
 }
 {
 rank=same;
 fix2 [style=invis];
-node2 [shape=record, label="<name> Node 2 (free) | value = 43 | {<next> next = 4 | <prev> prev = 1} "];
+node2 [shape=record, label="<name> Node 2 | value = 44 | {<next> next = 3 | <prev> prev = 1} "];
 }
 {
 rank=same;
 fix3 [style=invis];
-node3 [shape=record, label="<name> Node 3 | value = 44 | {<next> next = 0 | <prev> prev = 1} "];
+node3 [shape=record, label="<name> Node 3 | value = 44 | {<next> next = 4 | <prev> prev = 2} "];
 }
 {
 rank=same;
 fix4 [style=invis];
-node4 [shape=record, label="<name> Node 4 (free) | value = 0 | {<next> next = 5 | <prev> prev = 0} "];
+node4 [shape=record, label="<name> Node 4 | value = 44 | {<next> next = 5 | <prev> prev = 3} "];
 }
 {
 rank=same;
 fix5 [style=invis];
-node5 [shape=record, label="<name> Node 5 (free) | value = 0 | {<next> next = 6 | <prev> prev = 0} "];
+node5 [shape=record, label="<name> Node 5 | value = 44 | {<next> next = 6 | <prev> prev = 4} "];
 }
 {
 rank=same;
 fix6 [style=invis];
-node6 [shape=record, label="<name> Node 6 (free) | value = 0 | {<next> next = 7 | <prev> prev = 0} "];
+node6 [shape=record, label="<name> Node 6 | value = 44 | {<next> next = 7 | <prev> prev = 5} "];
 }
 {
 rank=same;
 fix7 [style=invis];
-node7 [shape=record, label="<name> Node 7 (free) | value = 0 | {<next> next = 0 | <prev> prev = 0} "];
+node7 [shape=record, label="<name> Node 7 | value = 44 | {<next> next = 8 | <prev> prev = 6} "];
+}
+{
+rank=same;
+fix8 [style=invis];
+node8 [shape=record, label="<name> Node 8 | value = 44 | {<next> next = 9 | <prev> prev = 7} "];
+}
+{
+rank=same;
+fix9 [style=invis];
+node9 [shape=record, label="<name> Node 9 | value = 44 | {<next> next = 10 | <prev> prev = 8} "];
+}
+{
+rank=same;
+fix10 [style=invis];
+node10 [shape=record, label="<name> Node 10 | value = 44 | {<next> next = 11 | <prev> prev = 9} "];
+}
+{
+rank=same;
+fix11 [style=invis];
+node11 [shape=record, label="<name> Node 11 | value = 44 | {<next> next = 12 | <prev> prev = 10} "];
+}
+{
+rank=same;
+fix12 [style=invis];
+node12 [shape=record, label="<name> Node 12 | value = 44 | {<next> next = 13 | <prev> prev = 11} "];
+}
+{
+rank=same;
+fix13 [style=invis];
+node13 [shape=record, label="<name> Node 13 | value = 44 | {<next> next = 14 | <prev> prev = 12} "];
+}
+{
+rank=same;
+fix14 [style=invis];
+node14 [shape=record, label="<name> Node 14 | value = 44 | {<next> next = 15 | <prev> prev = 13} "];
+}
+{
+rank=same;
+fix15 [style=invis];
+node15 [shape=record, label="<name> Node 15 | value = 44 | {<next> next = 16 | <prev> prev = 14} "];
+}
+{
+rank=same;
+fix16 [style=invis];
+node16 [shape=record, label="<name> Node 16 | value = 44 | {<next> next = 17 | <prev> prev = 15} "];
+}
+{
+rank=same;
+fix17 [style=invis];
+node17 [shape=record, label="<name> Node 17 | value = 44 | {<next> next = 0 | <prev> prev = 16} "];
+}
+{
+rank=same;
+fix18 [style=invis];
+node18 [shape=record, label="<name> Node 18 (free) | value = 0 | {<next> next = 19 | <prev> prev = 0} "];
+}
+{
+rank=same;
+fix19 [style=invis];
+node19 [shape=record, label="<name> Node 19 (free) | value = 0 | {<next> next = 20 | <prev> prev = 0} "];
+}
+{
+rank=same;
+fix20 [style=invis];
+node20 [shape=record, label="<name> Node 20 (free) | value = 0 | {<next> next = 21 | <prev> prev = 0} "];
+}
+{
+rank=same;
+fix21 [style=invis];
+node21 [shape=record, label="<name> Node 21 (free) | value = 0 | {<next> next = 22 | <prev> prev = 0} "];
+}
+{
+rank=same;
+fix22 [style=invis];
+node22 [shape=record, label="<name> Node 22 (free) | value = 0 | {<next> next = 23 | <prev> prev = 0} "];
+}
+{
+rank=same;
+fix23 [style=invis];
+node23 [shape=record, label="<name> Node 23 (free) | value = 0 | {<next> next = 24 | <prev> prev = 0} "];
+}
+{
+rank=same;
+fix24 [style=invis];
+node24 [shape=record, label="<name> Node 24 (free) | value = 0 | {<next> next = 25 | <prev> prev = 0} "];
+}
+{
+rank=same;
+fix25 [style=invis];
+node25 [shape=record, label="<name> Node 25 (free) | value = 0 | {<next> next = 26 | <prev> prev = 0} "];
+}
+{
+rank=same;
+fix26 [style=invis];
+node26 [shape=record, label="<name> Node 26 (free) | value = 0 | {<next> next = 27 | <prev> prev = 0} "];
+}
+{
+rank=same;
+fix27 [style=invis];
+node27 [shape=record, label="<name> Node 27 (free) | value = 0 | {<next> next = 28 | <prev> prev = 0} "];
+}
+{
+rank=same;
+fix28 [style=invis];
+node28 [shape=record, label="<name> Node 28 (free) | value = 0 | {<next> next = 29 | <prev> prev = 0} "];
+}
+{
+rank=same;
+fix29 [style=invis];
+node29 [shape=record, label="<name> Node 29 (free) | value = 0 | {<next> next = 30 | <prev> prev = 0} "];
+}
+{
+rank=same;
+fix30 [style=invis];
+node30 [shape=record, label="<name> Node 30 (free) | value = 0 | {<next> next = 31 | <prev> prev = 0} "];
+}
+{
+rank=same;
+fix31 [style=invis];
+node31 [shape=record, label="<name> Node 31 (free) | value = 0 | {<next> next = 0 | <prev> prev = 0} "];
 }
 edge [style=invis, weight = 100, minlen=2]
-fix0 -> fix1 -> fix2 -> fix3 -> fix4 -> fix5 -> fix6 -> fix7
+fix0 -> fix1 -> fix2 -> fix3 -> fix4 -> fix5 -> fix6 -> fix7 -> fix8 -> fix9 -> fix10 -> fix11 -> fix12 -> fix13 -> fix14 -> fix15 -> fix16 -> fix17 -> fix18 -> fix19 -> fix20 -> fix21 -> fix22 -> fix23 -> fix24 -> fix25 -> fix26 -> fix27 -> fix28 -> fix29 -> fix30 -> fix31
 
 edge [style=invis, weight = 100, minlen=6]
 fix0 -> node0;
@@ -54,6 +174,30 @@ fix4 -> node4;
 fix5 -> node5;
 fix6 -> node6;
 fix7 -> node7;
+fix8 -> node8;
+fix9 -> node9;
+fix10 -> node10;
+fix11 -> node11;
+fix12 -> node12;
+fix13 -> node13;
+fix14 -> node14;
+fix15 -> node15;
+fix16 -> node16;
+fix17 -> node17;
+fix18 -> node18;
+fix19 -> node19;
+fix20 -> node20;
+fix21 -> node21;
+fix22 -> node22;
+fix23 -> node23;
+fix24 -> node24;
+fix25 -> node25;
+fix26 -> node26;
+fix27 -> node27;
+fix28 -> node28;
+fix29 -> node29;
+fix30 -> node30;
+fix31 -> node31;
 
 }
 {
@@ -71,17 +215,41 @@ node1 -> head [dir = back, minlen = 5];
 {
 rank = same;
 tail;
-fix3;
-node3 -> tail [dir = back, minlen = 5];
+fix17;
+node17 -> tail [dir = back, minlen = 5];
 }
 {
 edge [constraint=false]
-node1 -> node3 [dir=both color="blue"]
+node1 -> node2 [dir=both color="blue"]
 node1 -> node0 [color="black"]
-node2 -> node4 [color="green"]
-node3 -> node0 [color="black"]
-node4 -> node5 [color="green"]
-node5 -> node6 [color="green"]
-node6 -> node7 [color="green"]
+node2 -> node3 [dir=both color="blue"]
+node3 -> node4 [dir=both color="blue"]
+node4 -> node5 [dir=both color="blue"]
+node5 -> node6 [dir=both color="blue"]
+node6 -> node7 [dir=both color="blue"]
+node7 -> node8 [dir=both color="blue"]
+node8 -> node9 [dir=both color="blue"]
+node9 -> node10 [dir=both color="blue"]
+node10 -> node11 [dir=both color="blue"]
+node11 -> node12 [dir=both color="blue"]
+node12 -> node13 [dir=both color="blue"]
+node13 -> node14 [dir=both color="blue"]
+node14 -> node15 [dir=both color="blue"]
+node15 -> node16 [dir=both color="blue"]
+node16 -> node17 [dir=both color="blue"]
+node17 -> node0 [color="black"]
+node18 -> node19 [color="green"]
+node19 -> node20 [color="green"]
+node20 -> node21 [color="green"]
+node21 -> node22 [color="green"]
+node22 -> node23 [color="green"]
+node23 -> node24 [color="green"]
+node24 -> node25 [color="green"]
+node25 -> node26 [color="green"]
+node26 -> node27 [color="green"]
+node27 -> node28 [color="green"]
+node28 -> node29 [color="green"]
+node29 -> node30 [color="green"]
+node30 -> node31 [color="green"]
 }
 }
